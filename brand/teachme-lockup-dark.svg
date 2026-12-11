@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 128" width="560" height="128">
+<svg x="8" y="8" width="108" height="112" viewBox="8 2 52 54">
+<defs><mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64"><rect width="64" height="64" fill="#fff"/><rect x="22" y="21" width="20" height="5" rx="2.5" fill="#000"/><rect x="29.5" y="21" width="5" height="17" rx="2.5" fill="#000"/><circle cx="49" cy="14" r="9" fill="#000"/></mask></defs>
+<g transform="translate(-1 -1)"><path d="M14 24a10 10 0 0 1 10-10h16a10 10 0 0 1 10 10v10a10 10 0 0 1-10 10H27L14 54z" fill="#FFFFFF" mask="url(#m)"/><path d="M49 6.5L51 12L56.5 14L51 16L49 21.5L47 16L41.5 14L47 12Z" fill="#F5B971"/></g></svg>
+<text x="140" y="90" font-family="'Space Grotesk','Inter',system-ui,sans-serif" font-weight="700" font-size="80" letter-spacing="-2.4" fill="#FFFFFF">Teach<tspan fill="#A5B0FF">Me</tspan></text>
+</svg>
